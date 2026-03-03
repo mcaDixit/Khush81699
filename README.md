@@ -105,7 +105,7 @@ Currently practicing:
 
 - 📧 khushboosgupta864@gmail.com  
 - 💼 LinkedIn: www.linkedin.com/in/khushboo-gupta-b073473a2  
-- 🐙 GitHub: github.com/Khush81699  
+- 🐙 GitHub:  https://github.com/Khush81699
 
 ---
 
