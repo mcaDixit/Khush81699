@@ -89,11 +89,12 @@ Hands-on SQL practice covering database concepts and queries.
 **What I did:** Wrote queries using SELECT, JOIN, GROUP BY, constraints, and subqueries to understand relational database design.
 
 ---
+
 ### 🔹 Calculator Web Application
 A responsive web-based calculator developed using HTML, CSS, and JavaScript.
-
 **What I did:** Built the user interface with HTML and CSS, implemented arithmetic operations using JavaScript DOM manipulation, handled input validation and error cases, and structured the project with separate files for maintainability. Included a MySQL script example for storing calculation history in future full-stack integration.
 
+---
 ## 📊 GitHub Stats
 
 <div align="center">
